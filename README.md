@@ -1,5 +1,5 @@
-[aguslr/docker-samba][1]
-========================
+[podapod/samba][1]
+==================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/samba)](https://hub.docker.com/r/aguslr/samba) [![image-size](https://img.shields.io/docker/image-size/aguslr/samba/latest)](https://hub.docker.com/r/aguslr/samba)
 
@@ -113,15 +113,15 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-samba.git
+       git clone https://github.com/podapod/samba.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-samba && docker-compose up --build -d
+       cd samba && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-samba
+[1]: https://github.com/podapod/samba
 [2]: https://www.samba.org/
 [3]: https://www.samba.org/samba/docs/current/man-html/smbpasswd.5.html
 [4]: https://www.samba.org/samba/docs/current/man-html/pdbedit.8.html
